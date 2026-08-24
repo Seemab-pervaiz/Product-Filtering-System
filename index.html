@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Product Filtering System</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header class="hero">
+
+        <div class="wrapper">
+
+            <h1>Discover Your Next Favorite Product</h1>
+
+            <p>
+                Search, filter and sort products quickly using JavaScript.
+            </p>
+
+        </div>
+
+    </header>
+
+    <section class="controls">
+
+        <div class="wrapper controls-grid">
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search products...">
+
+            </div>
+
+            <div class="select-box">
+
+                <select id="categoryFilter">
+
+                    <option value="all">All Categories</option>
+
+                </select>
+
+            </div>
+
+            <div class="select-box">
+
+                <select id="sortFilter">
+
+                    <option value="default">Sort By Price</option>
+                    <option value="low-high">Price: Low to High</option>
+                    <option value="high-low">Price: High to Low</option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="wrapper result-bar">
+
+        <h2 id="resultsCount">Showing 0 Products</h2>
+
+    </section>
+
+    <main class="wrapper">
+
+        <section id="productContainer" class="product-grid">
+
+        </section>
+
+    </main>
+
+    <section id="emptyState" class="empty-state hidden">
+
+        <i class="fa-solid fa-box-open"></i>
+
+        <h3>No Products Found</h3>
+
+        <p>Try changing your search or filter.</p>
+
+    </section>
+
+    <footer>
+
+        <div class="wrapper">
+
+            <p>
+                Product Filtering System &copy; 2026 |
+                Built with HTML, CSS & JavaScript
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

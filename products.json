@@ -1,0 +1,143 @@
+[
+  {
+    "id": 1,
+    "name": "Aurora Wireless Earbuds",
+    "category": "Electronics",
+    "price": 6499,
+    "image": "images/aurora-earbuds.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Nova Mechanical Keyboard",
+    "category": "Electronics",
+    "price": 8999,
+    "image": "images/nova-keyboard.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Summit Travel Backpack",
+    "category": "Accessories",
+    "price": 4299,
+    "image": "images/summit-backpack.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Classic Denim Jacket",
+    "category": "Fashion",
+    "price": 5499,
+    "image": "images/denim-jacket.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Pure Ceramic Coffee Mug",
+    "category": "Home",
+    "price": 899,
+    "image": "images/coffee-mug.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Eco Bamboo Desk Organizer",
+    "category": "Home",
+    "price": 1799,
+    "image": "images/desk-organizer.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Velocity Running Shoes",
+    "category": "Fashion",
+    "price": 7299,
+    "image": "images/running-shoes.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Crystal Glass Water Bottle",
+    "category": "Lifestyle",
+    "price": 1399,
+    "image": "images/water-bottle.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Orbit Smart Watch",
+    "category": "Electronics",
+    "price": 12499,
+    "image": "images/smart-watch.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Soft Knit Throw Blanket",
+    "category": "Home",
+    "price": 3599,
+    "image": "images/throw-blanket.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Urban Leather Wallet",
+    "category": "Accessories",
+    "price": 2499,
+    "image": "images/leather-wallet.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Studio LED Desk Lamp",
+    "category": "Home",
+    "price": 3199,
+    "image": "images/desk-lamp.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Breeze Cotton T-Shirt",
+    "category": "Fashion",
+    "price": 1599,
+    "image": "images/cotton-tshirt.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Infinity Bluetooth Speaker",
+    "category": "Electronics",
+    "price": 5799,
+    "image": "images/bluetooth-speaker.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Explorer Stainless Lunch Box",
+    "category": "Lifestyle",
+    "price": 2199,
+    "image": "images/lunch-box.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Minimal Wall Clock",
+    "category": "Home",
+    "price": 2799,
+    "image": "images/wall-clock.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Polar Winter Hoodie",
+    "category": "Fashion",
+    "price": 4899,
+    "image": "images/winter-hoodie.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Canvas Tote Bag",
+    "category": "Accessories",
+    "price": 1899,
+    "image": "images/tote-bag.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Vision HD Webcam",
+    "category": "Electronics",
+    "price": 4699,
+    "image": "images/webcam.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Pocket Daily Planner",
+    "category": "Stationery",
+    "price": 999,
+    "image": "images/daily-planner.jpg"
+  }
+  
+]
